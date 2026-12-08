@@ -1,0 +1,5 @@
+{
+    "subscription_id": "c358bf3f-ca05-4952-b257-856135e4cddc",
+    "resource_group": "rg-rossmann-mlops",
+    "workspace_name": "mlw-rossmann-forecasting"
+}

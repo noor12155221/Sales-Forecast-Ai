@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large generated datasets
+data/features/train_features.csv
+data/features/test_features.csv
+data/features/val_features.csv
+data/processed/rossmann_cleaned.csv
+
+# MLflow generated artifacts
+notebooks/mlruns/
+*.skops

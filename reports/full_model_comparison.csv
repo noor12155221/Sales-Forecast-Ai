@@ -1,0 +1,8 @@
+Model,Val WAPE (%),Test WAPE (%),Test RMSE,Test MAE,Test sMAPE (%),Test R2
+0. Naive Baseline (RollMean_28),17.5297,22.7634,1940.46,1502.27,22.7078,0.4824
+1. Linear Regression (OLS),11.3834,11.4916,1111.89,758.38,12.041,0.8301
+2. Ridge Regression (alpha=1000.0),11.3691,11.4293,1107.59,754.28,11.9866,0.8314
+3. Polynomial Degree-2 (alpha=1000.0),11.0427,10.7111,1063.59,706.88,10.8211,0.8445
+4. Random Forest Regressor,9.6299,10.6334,1035.84,701.75,10.6449,0.8525
+5. XGBoost Regressor,9.4814,10.2379,992.15,675.64,10.3213,0.8647
+6. LightGBM Regressor,9.7132,10.2474,990.9,676.28,10.3228,0.865
