@@ -278,7 +278,12 @@ with tab3:
     )
     if AZURE_PRED_PATH.exists():
         st.success(f"Loaded verified Azure ML cloud output: `{AZURE_PRED_PATH}`")
-        azure_df = pd.read_csv(AZURE_PRED_PATH)
+        azure_df = pd.read_csv(
+            AZURE_PRED_PATH,
+            sep=r"\s+",
+            header=None,
+            names=["Store", "Date", "Predicted_Sales", "Actual_Sales"],
+        )
         st.dataframe(azure_df.head(50), width="stretch", hide_index=True)
     else:
         st.write(
